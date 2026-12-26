@@ -1,19 +1,20 @@
 {
- "name": "keycloak",
- "version": "1.0.0",
- "title": "مكتبة keycloak للغة APL",
- "description": "عميل Keycloak. كلمات عربية للغة APL تلف حزمة keycloak.",
- "entry": "keycloak_funcs.py",
- "license": "PSF-2.0",
- "python": ">=3.9",
- "requires": [
-  "python-keycloak"
- ],
- "keywords": [
-  "apl",
-  "arabic",
-  "keycloak"
- ],
- "homepage": "https://github.com/AmmarBasha2011/apl-keycloak",
- "package": "keycloak"
+  "name": "keycloak",
+  "version": "1.0.0",
+  "title": "مكتبة keycloak للغة APL",
+  "description": "عميل Keycloak. كلمات عربية للغة APL تلف حزمة keycloak. محتاجة requests بتتسطّب مع المكتبة.",
+  "entry": "keycloak_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-keycloak",
+    "requests"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "keycloak"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-keycloak",
+  "package": "keycloak"
 }
