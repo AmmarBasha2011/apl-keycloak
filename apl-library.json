@@ -2,13 +2,12 @@
   "name": "keycloak",
   "version": "1.0.0",
   "title": "مكتبة keycloak للغة APL",
-  "description": "عميل Keycloak. كلمات عربية للغة APL تلف حزمة keycloak. محتاجة requests بتتسطّب مع المكتبة.",
+  "description": "عميل Keycloak. كلمات عربية للغة APL تلف حزمة keycloak.",
   "entry": "keycloak_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
   "requires": [
-    "python-keycloak",
-    "requests"
+    "python-keycloak"
   ],
   "keywords": [
     "apl",
