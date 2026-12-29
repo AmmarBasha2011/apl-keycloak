@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة keycloak للغة APL
 
 عميل Keycloak. كلمات عربية للغة APL تلف حزمة Python الحقيقية `keycloak`.
